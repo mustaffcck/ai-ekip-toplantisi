@@ -1,0 +1,15 @@
+# API anahtarları, toplantı kayıtları, hafıza ve ses önbelleği — ASLA yüklenmez
+data/
+
+# Python ortamı ve önbellek
+.venv/
+__pycache__/
+*.pyc
+
+# Yerel Claude Code ayarları
+.claude/
+
+# Kişi fotoğrafları (gerçek kişilere ait; depoya konmaz). Kendi avatarlarını avatarlar/ klasörüne ekle.
+images*.jpg
+avatarlar/*
+!avatarlar/.gitkeep
